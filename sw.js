@@ -1,7 +1,7 @@
 /* 나만의 AI 비서실 — offline cache
    앱을 수정하면 CACHE_VERSION 을 올려 주세요 (ai-office-v3 → v4).
    본문은 index.html 안에 암호화되어 들어 있으므로 따로 받을 소스 파일은 없습니다. */
-const CACHE_VERSION = 'ai-office-v3';
+const CACHE_VERSION = 'ai-office-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
