@@ -1,17 +1,24 @@
 {
   "name": "나만의 AI 비서실",
   "short_name": "비서실",
-  "description": "일정·할 일·메모·정보 금고를 한 곳에. AI 비서가 곁에 있는 나만의 모바일 비서실.",
+  "description": "일정·할 일·메모·정보 카드에 팀 비서 오피스를 더한 나만의 모바일 비서실.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait",
   "background_color": "#0A0A0C",
   "theme_color": "#0A0A0C",
   "lang": "ko",
   "dir": "ltr",
-  "categories": ["productivity", "utilities", "lifestyle"],
+  "categories": [
+    "productivity",
+    "utilities",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "./icon-192.png",
@@ -34,16 +41,26 @@
   ],
   "shortcuts": [
     {
-      "name": "AI 비서",
-      "short_name": "AI 비서",
+      "name": "팀 오피스",
+      "short_name": "오피스",
       "url": "./?tab=chat",
-      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     },
     {
       "name": "일정 & 할 일",
       "short_name": "일정",
       "url": "./?tab=plan",
-      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
